@@ -1,3 +1,5 @@
+# Data-Visualization
+Restaurant Tips Data Visualization using Matplotlib and Seaborn
 # Restaurant Tips - Data Visualization
 
 InternCircle Internship | Data Science & AI | Project 02
